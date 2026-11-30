@@ -25,9 +25,5 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-Knock knock.
-Who's there?
-Recursion.
-Recursion who?
-Knock knock.
+The generation of random numbers is too important to be left to chance.
 <!-- JOKE-END -->
