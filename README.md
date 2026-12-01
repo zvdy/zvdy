@@ -25,5 +25,6 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-The generation of random numbers is too important to be left to chance.
+Have a great weekend!
+I hope your code behaves the same on Monday as it did on Friday.
 <!-- JOKE-END -->
