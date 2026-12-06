@@ -25,8 +25,5 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-"Honey, go to the store and buy some eggs."
-"OK."
-"Oh and while you're there, get some milk."
-He never returned.
+UDP is better in the COVID era since it avoids unnecessary handshakes.
 <!-- JOKE-END -->
