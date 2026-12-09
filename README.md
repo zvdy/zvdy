@@ -25,5 +25,5 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-The glass is neither half-full nor half-empty, the glass is twice as big as it needs to be.
+Debugging: Removing the needles from the haystack.
 <!-- JOKE-END -->
