@@ -25,5 +25,5 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-I've got a really good UDP joke to tell you but I don’t know if you'll get it.
+ASCII silly question, get a silly ANSI.
 <!-- JOKE-END -->
