@@ -25,5 +25,5 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-Debugging: Removing the needles from the haystack.
+Debugging is like being the detective in a crime movie where you're also the murderer at the same time.
 <!-- JOKE-END -->
