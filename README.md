@@ -25,8 +25,5 @@ runtimes, GPU monitors.
 </p>
 
 <!-- JOKE-START -->
-Eight bytes walk into a bar.
-The bartender asks, "Can I get you anything?"
-"Yeah," reply the bytes.
-"Make us a double."
+I'd tell you a joke about NAT but I would have to translate.
 <!-- JOKE-END -->
